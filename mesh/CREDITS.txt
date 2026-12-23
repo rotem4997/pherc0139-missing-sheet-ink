@@ -1,0 +1,20 @@
+Scroll Layers | PHerc. 139 | 20250728140407 | 9.362 µm
+This is an experimental proposal between registered windings 45 and 47.
+It has no validated winding identity. Keep it separate from approved
+segments and inspect the CT. No ink or text reading is included.
+
+Source, reconstruction command, reference grids and limitations
+https://github.com/andreaenea0/scroll-layers/tree/main/recto/winding
+Data credits
+https://github.com/andreaenea0/scroll-layers/blob/main/DATA_SOURCES.md
+
+Derived by Scroll Layers from Vesuvius Challenge PHerc0139 open data
+using resampling, peak selection and mesh filtering.
+Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà,
+Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson,
+Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader,
+C. Seth Parker, W. Brent Seales.
+Vesuvius Challenge - CT Scans of Herculaneum Papyri.
+https://scrollprize.org/data#licenses
+Derived surface licensed under CC BY-NC 4.0
+https://creativecommons.org/licenses/by-nc/4.0/
